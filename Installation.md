@@ -10,7 +10,7 @@ sudo apt-get install --force-yes libsnappy1v5 libsnappy-dev  capnproto  libgoogl
     libssl-dev  libudev-dev  rabbitmq-server  google-perftools jq
 ```
 
-### Install Rust
+### Install rust
 CITA requires Rust nightly, we recommend installing Rust through [rustup](https://www.rustup.rs/)
 ```
 curl https://sh.rustup.rs -sSf | sh -s -- -y --default-toolchain nightly-2017-08-04
@@ -19,9 +19,14 @@ After rustup installed, please run
 ```
 source ~/.cargo/env
 ```
-Speed up by mirrors(for china)  
+Speed up by mirrors(for china).  
 [crates mirror](https://mirrors.ustc.edu.cn/help/rust-crates.html)  
-[toolchain mirror](https://mirrors.ustc.edu.cn/help/rust-static.html)  
+[toolchain mirror](https://mirrors.ustc.edu.cn/help/rust-static.html) 
+
+### Install rustfmt  
+```
+cargo install  —force —vers 0.9.0    rustfmt 
+```
 ### Checkout CITA
 ```
 git clone git@github.com:cryptape/cita.git -b master
@@ -100,4 +105,8 @@ make bench
 ### Code Coverage
 ```
 make cov
+```
+### code style&format
+```
+make fmt
 ```
