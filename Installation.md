@@ -13,21 +13,15 @@ sudo apt-get install --force-yes libsnappy1v5 libsnappy-dev  capnproto  libgoogl
 ### Install Rust
 CITA requires Rust nightly, we recommend installing Rust through [rustup](https://www.rustup.rs/)
 ```
-curl https://sh.rustup.rs -sSf | sh
+curl https://sh.rustup.rs -sSf | sh -s -- -y --default-toolchain nightly-2017-08-04
 ```
 After rustup installed, please run
 ```
 source ~/.cargo/env
 ```
-then we need switches to a right Rust nightly version
-```
-rustup toolchain install nightly-2017-06-29
-rustup show      #show the version of nightly-2017-06-29
-rustup default nightly-2017-06-29-x86_64-unknown-linux-gnu
-```
-Speed up by mirrors
-[creates](https://mirrors.ustc.edu.cn/help/rust-crates.html)
-[toolchain](https://mirrors.ustc.edu.cn/help/rust-static.html)
+Speed up by mirrors(for china)  
+[crates mirror](https://mirrors.ustc.edu.cn/help/rust-crates.html)  
+[toolchain mirror](https://mirrors.ustc.edu.cn/help/rust-static.html)  
 
 ### Build CITA
 ```
