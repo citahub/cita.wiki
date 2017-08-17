@@ -25,7 +25,7 @@ Speed up by mirrors(for china).
 
 ### Install rustfmt  
 ```
-cargo install  —force —vers 0.9.0    rustfmt 
+cargo install --force --vers 0.9.0 rustfmt 
 ```
 ### Checkout CITA
 ```
