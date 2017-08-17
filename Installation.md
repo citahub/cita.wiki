@@ -22,7 +22,10 @@ source ~/.cargo/env
 Speed up by mirrors(for china)  
 [crates mirror](https://mirrors.ustc.edu.cn/help/rust-crates.html)  
 [toolchain mirror](https://mirrors.ustc.edu.cn/help/rust-static.html)  
-
+### Checkout CITA
+```
+git clone git@github.com:cryptape/cita.git -b master
+```
 ### Build CITA
 ```
 make setup
