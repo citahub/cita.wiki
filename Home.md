@@ -1,1 +1,1 @@
-Welcome to the cita wiki!
+Welcome to the CITA wiki!
