@@ -6,9 +6,10 @@ _CITA is developed on Linux, the current installation guide will just focus on L
 
 ### Build dependencies
 ```
+sudo apt-get update
 sudo apt-get build-dep build-essential
 sudo apt-get install --force-yes pkg-config libsnappy1v5 libsnappy-dev  capnproto  libgoogle-perftools-dev  \
-    libssl-dev  libudev-dev  rabbitmq-server  google-perftools jq libsodium* librdkafka-dev
+    libssl-dev  libudev-dev  rabbitmq-server  google-perftools jq libsodium* libzmq3-dev
 ```
 
 ### Install rust
