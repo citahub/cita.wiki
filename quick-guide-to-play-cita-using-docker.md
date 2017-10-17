@@ -47,26 +47,30 @@ git clone http://github.com/cryptape/cita
 cd cita
 scripts/build_image_from_source.sh 
 ```
+## 使用docker-compose部署cita ##
+### 准备 ###
+```
+mkdir cita
+cd cita
+wget https://raw.githubusercontent.com/cryptape/cita/develop/scripts/docker-compose.yaml
 
-## 生成配置数据 ##
 ```
-#!shell
-docker-compose -f scripts/docker-compose.yaml run admin
+### 生成配置数据 ###
 ```
-
-## 启动4个节点 ##
-```
-#!shell
-docker-compose -f scripts/docker-compose.yaml up node0 node1 node2 node3
+docker-compose run admin
 ```
 
-## 关闭节点 ##
+### 启动4个节点 ###
 ```
-#!shell
+docker-compose up node0 node1 node2 node3
+```
+
+### 关闭节点 ###
+```
 # stop single node
-docker-compose -f scripts/docker-compose.yaml stop node0
+docker-compose stop node0
 # start single node
-docker-compose -f scripts/docker-compose.yaml start node0
-# power down all nodes
-docker-compose -f scripts/docker-compose.yaml down 
+docker-compotse start node0
+# stop all nodes
+docker-compose down 
 ```
