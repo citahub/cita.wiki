@@ -8,12 +8,10 @@
 # 操作指导 #
 ## 安装docker及docker-compose ##
 ```
-#!shell
 sudo apt-get install docker docker-compose  docker.io
 ```
 国内访问hub.docker.com可采用镜像加速:
 ```
-#!shell
 sudo cat > /etc/docker/daemon.json  << EOF
 {
   "registry-mirror": [ "https://registry.docker-cn.com" ]
@@ -24,14 +22,12 @@ EOF
 ## 获取CITA镜像 ##
 ### 直接从hub.docker.com拉取
 ```
-#!shell
 docker pull cryptape/play
 ```
 
 ### 从发布件构建 ###
 #### 从二进制发布件构建 ###
 ```
-#!shell
 wget https://github.com/cryptape/cita/releases/cita-v0.1.0.tar.bz2
 tar xf cita-v0.1.0.tar.bz2
 cd cita
@@ -42,7 +38,6 @@ scripts/build_image_from_binary.sh
 
 #### 从源码编译生成发布件 ####
 ```
-#!shell
 git clone http://github.com/cryptape/cita
 cd cita
 scripts/build_image_from_source.sh 
