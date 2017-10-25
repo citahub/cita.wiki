@@ -60,12 +60,17 @@ docker-compose run admin
 docker-compose up node0 node1 node2 node3
 ```
 
-### 关闭节点 ###
+### 关闭单个节点 ###
 ```
-# stop single node
 docker-compose stop node0
-# start single node
-docker-compotse start node0
-# stop all nodes
-docker-compose down 
 ```
+
+### 启动单个节点 ###
+```
+docker-compose start node0
+```
+
+### 关闭所有节点 ###
+```
+docker-compose down 
+``
