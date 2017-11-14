@@ -32,18 +32,21 @@ Speed up by mirrors(for china).
 ```
 cargo install --force --vers 0.9.0 rustfmt 
 ```
+
 ### Checkout CITA
 ```
 git clone git@github.com:cryptape/cita.git -b master
 ```
+
 ### Build CITA
 
 If you're using distribution (e.g. Archlinux) with openssl newer than 1.0, please export env vars below before build:
+```
+export OPENSSL_INCLUDE_DIR=/path/to/openssl-1.0
+export OPENSSL_LIB_DIR=/path/to/openssl-1.0
+```
 
-```
-export OPENSSL_INCLUDE_DIR=/usr/include/openssl-1.0
-export OPENSSL_LIB_DIR=/usr/lib/openssl-1.0
-```
+Setup:
 
 ```
 make setup
