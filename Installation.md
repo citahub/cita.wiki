@@ -5,6 +5,9 @@ _For Chinese version please check [中文文档](http://cita.readthedocs.io/zh_C
 _CITA is developed on Linux, the current installation guide will just focus on Linux(Ubuntu/Debian). For more systems like Mac or other Unix systems will be update soon. It's also very good if you could contribute the documents to us._
 
 ### Build dependencies
+
+Install dependencies on Ubuntu:
+
 ```
 sudo apt-get update
 sudo apt-get build-dep build-essential
@@ -34,6 +37,14 @@ cargo install --force --vers 0.9.0 rustfmt
 git clone git@github.com:cryptape/cita.git -b master
 ```
 ### Build CITA
+
+If you're using distribution (e.g. Archlinux) with openssl newer than 1.0, please export env vars below before build:
+
+```
+export OPENSSL_INCLUDE_DIR=/usr/include/openssl-1.0
+export OPENSSL_LIB_DIR=/usr/lib/openssl-1.0
+```
+
 ```
 make setup
 ```
