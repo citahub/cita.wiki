@@ -1,5 +1,5 @@
-* [Amend quotaPrice to 0](#Amend quotaPrice to 0)
-* [Amend token info](#Amend token info)
+* [Amend quotaPrice to 0](##amend-quotaprice-to-0)
+* [Amend token info](#amend-token-info)
 
 # Amend quotaPrice to 0
 
