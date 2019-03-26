@@ -1,3 +1,5 @@
+# Amend quotaPrice to 0
+
 ## Basic info
 
 * contract addr: `0xffffffffffffffffffffffffffffffffff020010`
