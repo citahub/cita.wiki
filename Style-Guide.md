@@ -3,6 +3,7 @@
 * [Solidity](#Solidity)
 * [Python](#Python)
 * [JavaScript](#JavaScript)
+* [Doc](#Doc)
 
 ## Rust
 
@@ -21,5 +22,9 @@ TBD
 TBD
 
 ## JavaScript
+
+TBD
+
+## Doc
 
 TBD
