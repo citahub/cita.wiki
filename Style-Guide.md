@@ -7,7 +7,7 @@
 
 ## Rust
 
-TBD
+[Guide](https://github.com/rust-dev-tools/fmt-rfcs/blob/master/guide/guide.md)
 
 ## Shell
 
