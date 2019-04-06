@@ -7,23 +7,23 @@
 
 ## Rust
 
-[Guide](https://github.com/rust-dev-tools/fmt-rfcs/blob/master/guide/guide.md)
+[Rust Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Rust.md)
 
 ## Shell
 
-TBD
+[Shell Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Shell.md)
 
 ## Solidity
 
-TBD
+[Solidity Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Solidity.md)
 
 ## Python
 
-TBD
+[Python Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Python.md)
 
 ## JavaScript
 
-TBD
+[JavaScript Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/JavaScript.md)
 
 ## Doc
 
