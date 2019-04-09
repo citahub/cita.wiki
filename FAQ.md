@@ -1,0 +1,1 @@
+Check the [FAQ](https://docs.citahub.com/zh-CN/next/cita/ref/faq) doc.
