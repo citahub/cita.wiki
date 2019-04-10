@@ -13,6 +13,8 @@
 
 [Shell Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Shell.md)
 
+* Use functions and local variables for whole shell scripts.
+
 ## Solidity
 
 [Solidity Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Solidity.md)
