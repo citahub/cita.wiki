@@ -5,7 +5,7 @@ CITA（ Cryptape Inter-enterprise Trust Automation ）is a smart contract suppor
 
 ## Technologies for Users and developers.
 
-You may wonder What is CITA and How to build your own blockchain network. Check [CITA Docs](https://docs.nervos.org/cita/#/zh/develop/) for the first. In here, you can get into know:
+You may wonder What is CITA and How to build your own blockchain network. Check [CITA Docs](https://docs.citahub.com/zh-CN/cita/cita-intro) for the first. In here, you can get into know:
 
 * [How to set up a simple CITA network](https://docs.nervos.org/cita/#/chain/getting_started)
 * [How to config your blockchain network](https://docs.nervos.org/cita/#/chain/config_tool)
@@ -33,32 +33,6 @@ Other Resources (paper, podcast, videos)
   * Coming soon
 * Gain insight into the algorithm, logic and code in CITA
   * Coming soon
-
-## Solutions for Organizations.
-
-Now, we privide [Nervos AppChain](https://github.com/nervosnetwork/appchain) as our blockchain solutions for origanization, which is an open source high performance layer2 solution in Nervos Network. It includes the a blockchain Kernel (CITA) and several Blockchain Facilities to connect operators, developers and users. No matter it is building your own blochain network or developing you Dapps on our testnet, Appchain will definitely meet your needs.
-
-Blockchain Kernel: CITA
-
-Blockchain Facilities:
-* Neuron: a DApp browser and a blockchain wallet that supports both CITA and Ethereum.
-  * [Neuron (Andriod)]( https://github.com/cryptape/neuron-android) 
-  * [Neuron (iOS)](https://github.com/cryptape/neuron-ios)
-* [Microscope](https://github.com/cryptape/microscope): a full-featured blockchain browser platform.
-* [ReBirth](https://github.com/cryptape/re-birth): is a blockchain explorer cache server for AppChain
-* SDK
-  * [Java](https://github.com/cryptape/nervosj)
-  * [Rust](https://github.com/cryptape/rust-web3)
-  * [JavaScript](https://github.com/cryptape/nervos.js)
-
-Other Resources (paper, podcast, videos)
-* [Nervos AppChain：区块链普及的重要拼图](https://mp.weixin.qq.com/s/yUWCAa4tVioxPxU_1LpDXQ)
-
-Whether you’re a small group project or large enterprise, Appchain can work with you to build next-generation decentralised technologies. Our core team can also offer dedicated support technicians to assist you in developing with the Appchain technology stack. What can we do for you?
-* Advisory services: Tap into our extensive experience in blockchain architecture and ensure you make the right decisions.
-* Cumstomizable features: By configuring and customizing the services, Appchain can meet all the needs of enterprise. No matter which of blockchain network you choose to build, we make sure to offer you the right set of features.
-
-Want to know how AppChain can help your project? Send an email to contract@cryptape.com to find out more.
 
 
 
