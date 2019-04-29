@@ -7,14 +7,9 @@ CITA（ Cryptape Inter-enterprise Trust Automation ）is a smart contract suppor
 
 You may wonder What is CITA and How to build your own blockchain network. Check [CITA Docs](https://docs.citahub.com/zh-CN/cita/cita-intro) for the first. In here, you can get into know:
 
-* [How to set up a simple CITA network](https://docs.nervos.org/cita/#/chain/getting_started)
-* [How to config your blockchain network](https://docs.nervos.org/cita/#/chain/config_tool)
-* [How to use contracts and tools to manage the system](https://docs.nervos.org/cita/#/system_management/contracts)
-* [Gain insight into the architecture of CITA](https://docs.nervos.org/cita/#/architecture/architecture)
-
-If you want to build your own application on CITA, here is the [detailed guide](https://docs.nervos.org/nervos-appchain-docs/#/quick-start/build-dapp).
- 
-And there are some [demo Dapps](https://github.com/cryptape/dapp-demos).
+* [How to set up a simple CITA network](https://docs.citahub.com/zh-CN/cita/getting-started)
+* [How to config your blockchain network](https://docs.citahub.com/zh-CN/cita/configuration/config-overview)
+* [How to use contracts and tools to manage the system](https://docs.citahub.com/zh-CN/cita/system/contracts)
 
 Other Resources (paper, podcast, videos)
 
