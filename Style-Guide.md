@@ -4,6 +4,7 @@
 * [Python](#Python)
 * [JavaScript](#JavaScript)
 * [Doc](#Doc)
+* [Logging](#Logging)
 
 ## Rust
 
@@ -30,3 +31,7 @@
 ## Doc
 
 TBD
+
+## Logging
+
+[Logging Format](https://github.com/cryptape/cita/blob/develop/style-guide/logging.md)
