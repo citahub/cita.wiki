@@ -1,1 +1,1 @@
-TBD
+[Naming style guide](https://github.com/cryptape/cita/blob/develop/style-guide/naming.md)
