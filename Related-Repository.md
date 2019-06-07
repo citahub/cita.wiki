@@ -16,5 +16,4 @@
 * [Privacy transaction using zero-knowledge](https://github.com/cryptape/zktx)
 * [Example of privacy transaction](https://github.com/cryptape/zktx_example)
 * [CITA Logger](https://github.com/cryptape/cita-logger)
-* [homebrew-cita](https://github.com/cryptape/homebrew-cita)
 
