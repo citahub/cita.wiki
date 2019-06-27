@@ -1,1 +1,1 @@
-[Naming style guide](https://github.com/cryptape/cita/blob/develop/style-guide/naming.md)
+[Naming style guide](https://github.com/cryptape/cita/blob/develop/docs/style-guide/naming.md)
