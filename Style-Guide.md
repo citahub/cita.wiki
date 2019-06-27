@@ -8,25 +8,25 @@
 
 ## Rust
 
-[Rust Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Rust.md)
+[Rust Code Style Guide](https://github.com/cryptape/cita/blob/develop/docs/style-guide/Rust.md)
 
 ## Shell
 
-[Shell Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Shell.md)
+[Shell Code Style Guide](https://github.com/cryptape/cita/blob/develop/docs/style-guide/Shell.md)
 
 * Use functions and local variables for whole shell scripts.
 
 ## Solidity
 
-[Solidity Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Solidity.md)
+[Solidity Code Style Guide](https://github.com/cryptape/cita/blob/develop/docs/style-guide/Solidity.md)
 
 ## Python
 
-[Python Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/Python.md)
+[Python Code Style Guide](https://github.com/cryptape/cita/blob/develop/docs/style-guide/Python.md)
 
 ## JavaScript
 
-[JavaScript Code Style Guide](https://github.com/cryptape/cita/blob/develop/style-guide/JavaScript.md)
+[JavaScript Code Style Guide](https://github.com/cryptape/cita/blob/develop/docs/style-guide/JavaScript.md)
 
 ## Doc
 
@@ -34,4 +34,4 @@ TBD
 
 ## Logging
 
-[Logging Format](https://github.com/cryptape/cita/blob/develop/style-guide/logging.md)
+[Logging Format](https://github.com/cryptape/cita/blob/develop/docs/style-guide/logging.md)
