@@ -16,4 +16,5 @@
 * [Privacy transaction using zero-knowledge](https://github.com/cryptape/zktx)
 * [Example of privacy transaction](https://github.com/cryptape/zktx_example)
 * [CITA Logger](https://github.com/cryptape/cita-logger)
+* [CITA On-chain governance entry contract](https://github.com/cryptape/cita-gov-general-demo)
 
